@@ -103,6 +103,20 @@ Seven need a paid plan:
 Seat map, review and alert results render as interactive
 [MCP Apps](https://modelcontextprotocol.io) widgets in clients that support them.
 
+## Events
+
+The server supports [MCP events](https://modelcontextprotocol.io/extensions/events),
+so an agent can react when an alert fires. Create the alert first, then
+subscribe to its event.
+
+| Event | Fires |
+|---|---|
+| `seat_alert.triggered` | When a seat alert finds matching seats |
+| `flight_alert.triggered` | When a flight alert sees an aircraft change, a schedule change or a delay |
+
+Both events support webhook (`events/subscribe`) and poll (`events/poll`)
+delivery. See the [server docs](https://flightseatmap.com/docs/mcp#events).
+
 ## Authentication
 
 OAuth 2.1 with PKCE and dynamic client registration — there is no API key to
