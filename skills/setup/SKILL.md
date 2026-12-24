@@ -12,11 +12,8 @@ Keep it to a few messages. Do not explain the plugin before you start.
 ## 1. Check the connection
 
 The plugin loads the `flightseatmap` MCP server on its own. If no `flightseatmap` tools are available,
-run this, then tell the user to restart Claude Code and run `/flightseatmap:setup` again:
-
-```bash
-claude mcp add --transport http flightseatmap https://mcp.flightseatmap.com/mcp
-```
+tell the user to add the server with the install steps for their client at https://flightseatmap.com/mcp,
+restart the client, and run `/flightseatmap:setup` again.
 
 Every tool needs a FlightSeatmap sign-in. The first tool call opens a browser window for OAuth. Tell the user to expect it and to use a free account if they have none.
 

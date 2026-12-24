@@ -17,8 +17,7 @@ is currently taken.
 MCP server: `https://mcp.flightseatmap.com/mcp` (Streamable HTTP).
 
 Alerts require a **signed-in account**, so unlike the read-only seat map tools these need
-OAuth. Run the flow in <https://flightseatmap.com/auth.md> — dynamic client registration
-plus PKCE, no API key to request. Some alert types also require a paid plan; the tool
+OAuth. Sign in through the browser window the client opens. No API key is needed. Some alert types also require a paid plan; the tool
 response carries the checkout URL if so.
 
 ## Workflow

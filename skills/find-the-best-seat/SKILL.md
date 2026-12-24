@@ -16,10 +16,6 @@ Preferred: the MCP server at `https://mcp.flightseatmap.com/mcp` (Streamable HTT
 The read-only tools below need **no authentication** — do not send the user through OAuth
 unless you hit a paid tool.
 
-Alternative: the HTTP API described by <https://flightseatmap.com/openapi.json>.
-
-Auth, when you need it: <https://flightseatmap.com/auth.md>.
-
 ## Workflow
 
 1. **Get the flight number.** Airline IATA code + number, e.g. `BA117`, `QF1`, `UA900`.
