@@ -8,8 +8,7 @@ license: Proprietary — see https://flightseatmap.com/terms
 
 ## Connect
 
-MCP server: `https://mcp.flightseatmap.com/mcp` (Streamable HTTP). Setup and more skills:
-<https://flightseatmap.com/.well-known/agent-skills/index.json>. Auth: <https://flightseatmap.com/auth.md>.
+MCP server: `https://mcp.flightseatmap.com/mcp` (Streamable HTTP).
 
 Reading the seat map needs **no authentication**. Alerts need a signed-in paid account.
 
